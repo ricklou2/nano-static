@@ -69,6 +69,12 @@ sh build/build-nano-8.sh
 | arm64 | aarch64-linux-musl | aarch64-linux-android24 |
 | arm | arm-linux-musleabihf | armv7a-linux-androideabi24 |
 
+### License
+
+This project redistributes a static build of **nano** under the **GNU GPL-3.0** license; see [LICENSE](LICENSE) for the full text. The upstream source and copyright belong to the original authors.
+
+The bundled ncurses is licensed under the permissive MIT-style license.
+
 ---
 
 ## 简体中文
@@ -136,6 +142,12 @@ sh build/build-nano-8.sh
 | arm64 | aarch64-linux-musl | aarch64-linux-android24 |
 | arm | arm-linux-musleabihf | armv7a-linux-androideabi24 |
 
+### 许可证
+
+本项目以 **GNU GPL-3.0** 许可证重新分发 **nano** 的静态构建，完整文本见 [LICENSE](LICENSE)。上游源码与版权归原作者所有。
+
+附带的 ncurses 采用宽松的 MIT 风格许可证。
+
 ---
 
 ## 繁體中文
@@ -202,3 +214,8 @@ sh build/build-nano-8.sh
 | x86 | x86-linux-musl | i686-linux-android24 |
 | arm64 | aarch64-linux-musl | aarch64-linux-android24 |
 | arm | arm-linux-musleabihf | armv7a-linux-androideabi24 |
+### 授權條款
+
+本計畫以 **GNU GPL-3.0** 授權條款重新散佈 **nano** 的靜態建構，完整內容見 [LICENSE](LICENSE)。上游原始碼與版權歸原作者所有。
+
+附帶的 ncurses 採用寬鬆的 MIT 風格授權條款。
